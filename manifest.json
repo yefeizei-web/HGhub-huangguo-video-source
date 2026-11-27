@@ -1,0 +1,5 @@
+{
+  "name": "黄果视频 · HGhub 独立片源",
+  "description": "适用于 HPP 1.0 的 huangguo.video 片源。与个人短剧源分开安装；游客试看与清晰度以网站权限为准。",
+  "plugins": [{"id":"personal.huangguo-video","name":"黄果视频","version":"1.0.0","url":"huangguo-video.js"}]
+}

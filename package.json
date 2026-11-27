@@ -1,0 +1,1 @@
+{"name":"hghub-huangguo-video-source","version":"1.0.0","private":true,"type":"module","license":"MIT","scripts":{"test":"node tests/native.mjs"}}

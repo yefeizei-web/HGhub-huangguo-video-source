@@ -1,0 +1,30 @@
+{
+  "checked_on": "2026-11-26",
+  "site": "https://huangguo.video/",
+  "publisher": "https://huangguo-publish.com/",
+  "github_candidates": [
+    {
+      "repo": "CoderL98/hghub-plugins",
+      "kind": "Community HPP plugins",
+      "license": null,
+      "conclusion": "No license detected; existing Huangguo source targets huangguoai.com, not verified against this distinct site; no code copied or executed"
+    },
+    {
+      "repo": "SikROo/huangguo-spider",
+      "pushed_at": "2026-11-14T07:11:52Z",
+      "kind": "Community JS spider",
+      "license": null,
+      "actual_source_inspected": true,
+      "conclusion": "Actual source targets huangguoai.com and a Cloudflare Worker intermediary; not a drop-in HPP implementation for this site; no code copied or executed"
+    },
+    {
+      "repo": "mzpbvsig/huangguo-skill",
+      "pushed_at": "2026-08-30T10:30:24Z",
+      "kind": "MIT parser CLI/runtime",
+      "license": "MIT",
+      "conclusion": "Older huangguoai.com page model; reference only, not current huangguo.video player model"
+    }
+  ],
+  "implemented_on": "2026-11-27",
+  "reuse_decision": "Write original single-file HPP adapter against actual public HTML/API structures. No code copied or executed from unlicensed candidate plugins. HGhub protocol is used as the host contract; no host source or proxy credentials are distributed here."
+}
