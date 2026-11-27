@@ -1,0 +1,73 @@
+{
+  "plugin_id": "personal.huangguo-video",
+  "version": "1.0.0",
+  "date": "2026-11-27",
+  "native_host_baseline": "HGhub v0.0.5 / personal 1.3.0 HPP implementation",
+  "native": {
+    "engine": "actual HGhub Rust/QuickJS stdio host",
+    "passed": [
+      "Unmodified production metadata imports without enabling or network",
+      "Real QuickJS factory and publisher initialization",
+      "Homepage maps cards and deduplicates stable IDs",
+      "Categories read real HTML filter links",
+      "Catalog pagination follows actual next link and ends",
+      "Feed supplies direct entry episode IDs only for videos",
+      "Search encodes query and permits empty results",
+      "Series episodes have stable IDs and real episode ordering",
+      "Standalone video detail has one actual episode",
+      "Guest playback preserves restrictions and expiring ticket",
+      "Refresh re-reads playback page instead of stale URL",
+      "Native media session rewrites master, child, AES key and segment URLs",
+      "Unavailable content and invalid identifiers fail explicitly",
+      "Failed ticket is rejected",
+      "Changed permission schema fails instead of presenting unrestricted playback",
+      "Expired guest ticket fails instead of entering a dead media session",
+      "Publisher refresh keeps previous cache on failure",
+      "Manual address rejects credentials"
+    ],
+    "fixtureOnlyHttpOverride": true,
+    "productionCodeHttpsOnly": true
+  },
+  "live": {
+    "date": "2026-11-27T06:50:44.084Z",
+    "runtime": "HGhub Rust/QuickJS",
+    "mediaSegmentsDownloaded": 0,
+    "imagesDownloaded": 0,
+    "physicalIphoneTested": false,
+    "initialized": true,
+    "endpointOrigin": "https://huangguoai.world",
+    "homeItems": 36,
+    "categories": 7,
+    "catalogItems": 40,
+    "searchItems": 1,
+    "detailEpisodes": 4,
+    "nativeSessionPrepared": true,
+    "playbackLabel": "网站默认",
+    "masterStatus": 200,
+    "variants": 2,
+    "childStatus": 200,
+    "playlistDurationSec": 249.13333300000005,
+    "encryptedHls": true,
+    "keyStatus": 200,
+    "keyBytes": 16,
+    "segmentHeadStatus": 200,
+    "segmentContentType": "video/mp2t",
+    "passed": true
+  },
+  "subscription": {
+    "location": "https://raw.githubusercontent.com/yefeizei-web/HGhub-huangguo-video-source/main/manifest.json",
+    "checkedAt": "2026-11-27T06:50:03.455Z",
+    "preview": true,
+    "installedReady": true,
+    "subscriptionSaved": true,
+    "remoteSourceMatches": true,
+    "pluginSha256": "c7a2655f88b6845c5a6baedb47d154fce1ffc67906f874fdd91bf1226a4521f1",
+    "updateCheck": true,
+    "passed": true
+  },
+  "limits": [
+    "No iPhone/Duo physical installation or decoding test",
+    "No video/audio segments or cover images downloaded",
+    "Server-side guest preview and member quality restrictions apply"
+  ]
+}

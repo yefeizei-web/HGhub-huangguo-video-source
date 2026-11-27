@@ -10,7 +10,7 @@
 https://raw.githubusercontent.com/yefeizei-web/HGhub-huangguo-video-source/main/manifest.json
 ```
 
-选择「黄果视频」安装、启用，并在应用设置打开成人内容显示。也可直接导入仓库中的 `huangguo-video.js` 文件。插件标记 `mature: true`，默认显示策略由宿主控制。
+预览后先点击「保存订阅」，再选择「黄果视频」安装、启用，并在应用设置打开成人内容显示。也可直接导入仓库中的 `huangguo-video.js` 文件。插件标记 `mature: true`，默认显示策略由宿主控制。
 
 ## 功能与设置
 

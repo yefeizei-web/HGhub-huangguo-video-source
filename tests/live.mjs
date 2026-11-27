@@ -24,6 +24,8 @@ try{
  report.playlistDurationSec=[...child.matchAll(/#EXTINF:([\d.]+)/g)].reduce((s,m)=>s+Number(m[1]),0);
  const key=child.match(/#EXT-X-KEY:[^\n]*URI="([^"]+)"/);report.encryptedHls=!!key;
  if(key){const kr=await fetch(new URL(key[1],prepared.url));report.keyStatus=kr.status;report.keyBytes=(await kr.arrayBuffer()).byteLength;assert.equal(kr.status,200);assert.equal(report.keyBytes,16);}
+ const firstSegment=child.split('\n').find(x=>x.trim()&&!x.startsWith('#'));assert(firstSegment);
+ const segmentHead=await fetch(new URL(firstSegment,prepared.url),{method:'HEAD'});report.segmentHeadStatus=segmentHead.status;report.segmentContentType=segmentHead.headers.get('content-type');assert(segmentHead.ok);
  await host.request('media.release',{sessionId:prepared.sessionId});
  report.passed=true;
  await mkdir(new URL('../test-results/',import.meta.url),{recursive:true});await writeFile(new URL('../test-results/live.json',import.meta.url),JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));
